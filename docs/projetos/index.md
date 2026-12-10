@@ -1,49 +1,24 @@
 # Projetos
 
-Esta seção reúne os projetos selecionados para o portfólio técnico.
+Estudos de engenharia de software, de fundações backend e sistemas com estado a observabilidade, automação e desenvolvimento web.
 
-O objetivo não é expor código confidencial, dados reais ou regras internas, mas apresentar capacidade técnica, organização, visão de produto e maturidade na forma de documentar e demonstrar soluções.
+## Backend, arquitetura e infraestrutura
 
-<div class="grid cards" markdown>
+| Projeto | Foco do estudo |
+| --- | --- |
+| [AtlasCore](atlascore.md) | Scaffolding, modularidade e evolução de contratos em uma fundação backend. |
+| [NexoDesk](nexodesk.md) | Consistência sob concorrência, autorização contextual e tempo real em atendimento B2B. |
+| [Rúbrica](rubrica.md) | Integridade documental, versionamento e testes em camadas para gestão e assinatura de PDFs. |
+| [Platform Infra](platform-infra.md) | Coleta, armazenamento e visualização de telemetria para serviços conteinerizados. |
+| [Atlas](atlas.md) | Visão geral de uma base para backends, automações e produtos digitais. |
 
--   **SIB — Summit Internacional de Branding**
+## Web, automação e IoT
 
-    ---
+| Projeto | Foco do estudo |
+| --- | --- |
+| [SIB](sib.md) | Site internacional com Angular, prerenderização, SEO e conteúdo por edição. |
+| [Bronte Belo](bronte-belo.md) | Site institucional e gestão de conteúdo para um restaurante. |
+| [BOT FIPE](bot-fipe.md) | Automação de coleta e normalização de dados públicos de veículos. |
+| [Sistema para Vinícola](vinicola.md) | Monitoramento de temperatura com sensores, MQTT e visualização em tempo real. |
 
-    Reconstrução de site institucional internacional com Angular, SEO técnico, prerender, analytics, performance e infraestrutura de produção.
-
-    [Abrir case](sib.md)
-
--   **Bronte Belo**
-
-    ---
-
-    Projeto web publicado, usado como demonstração visual e entrega pública.
-
-    [Abrir case](bronte-belo.md)
-
--   **BOT FIPE**
-
-    ---
-
-    Automação para coleta, organização e consulta de dados da Tabela FIPE.
-
-    [Abrir documentação](bot-fipe.md)
-
--   **Sistema para Vinícola**
-
-    ---
-
-    Estudo de caso com front demonstrativo usando dados mockados.
-
-    [Abrir estudo de caso](vinicola.md)
-
--   **Atlas**
-
-    ---
-
-    Plataforma base apresentada em alto nível, preservando partes confidenciais.
-
-    [Abrir visão geral](atlas.md)
-
-</div>
+A [seção de pesquisa](../pesquisa/ia_generativa_no_desenvolvimento_de_software.md) reúne um estudo exploratório sobre IA generativa no desenvolvimento de software.

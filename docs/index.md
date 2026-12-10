@@ -1,80 +1,16 @@
-# Portfólio Técnico - Matheus Paiva
+# Portfólio Técnico — Matheus Paiva
 
-Sou desenvolvedor com foco em **backend**, **automação**, **APIs**, **integrações**, **arquitetura de sistemas** e **documentação técnica**.
+Sou desenvolvedor de software com foco em **backend, arquitetura e infraestrutura**. Trabalho com APIs, integrações e persistência e me interesso por como os sistemas evoluem, como suas mudanças são verificadas e como seu comportamento pode ser investigado.
 
-Este portfólio reúne projetos selecionados para demonstrar minha capacidade de construir soluções reais, organizar sistemas, documentar decisões técnicas e transformar problemas em produtos utilizáveis.
-
-!!! note "Confidencialidade"
-    Alguns projetos possuem informações limitadas por motivos de confidencialidade. Código-fonte, dados reais, credenciais, regras internas e estratégias comerciais sensíveis não são expostos publicamente.
-
----
-
-## Projetos em destaque
+## Estudos em destaque
 
 <div class="grid cards" markdown>
 
--   **SIB — Summit Internacional de Branding**
-
-    ---
-
-    Reconstrução do site oficial de um evento internacional, com Angular, prerender, SEO técnico, alta performance e publicação em produção.
-
-    [Ver projeto](projetos/sib.md)
-
--   **Bronte Belo**
-
-    ---
-
-    Projeto web publicado com foco em presença digital, apresentação visual e navegação simples para usuários finais.
-
-    [Ver projeto](projetos/bronte-belo.md)
-
--   **BOT FIPE**
-
-    ---
-
-    Automação para coleta, organização e consulta de dados relacionados à Tabela FIPE.
-
-    [Ver documentação](projetos/bot-fipe.md)
-
--   **Sistema para Vinícola**
-
-    ---
-
-    Demonstração de sistema web para gestão de processos internos de uma vinícola, usando dados fictícios.
-
-    [Ver estudo de caso](projetos/vinicola.md)
-
--   **Atlas**
-
-    ---
-
-    Plataforma base para construção de soluções, automações e sistemas derivados, apresentada em visão de alto nível.
-
-    [Ver visão geral](projetos/atlas.md)
+-   **AtlasCore** — Como criar uma base reutilizável e deixar espaço para a evolução de cada aplicação? [Explorar o estudo](projetos/atlascore.md)
+-   **NexoDesk** — Como manter mudanças concorrentes coerentes e informar a interface em tempo real? [Explorar o estudo](projetos/nexodesk.md)
+-   **Rúbrica** — Como preservar o vínculo entre a versão de um PDF, uma operação e seu histórico? [Explorar o estudo](projetos/rubrica.md)
+-   **Platform Infra** — Como usar métricas, logs e rastros para investigar serviços conteinerizados? [Explorar o estudo](projetos/platform-infra.md)
 
 </div>
 
----
-
-## Principais competências demonstradas
-
-- Desenvolvimento backend com Python
-- Desenvolvimento frontend com Angular e TypeScript
-- Construção de APIs
-- Arquitetura de sistemas
-- SEO técnico, SSR e prerender
-- Performance, acessibilidade e responsividade
-- Docker, Nginx e publicação com HTTPS
-- Organização de projetos
-- Automação e coleta de dados
-- Documentação técnica
-- Integração com serviços externos
-- Cuidado com confidencialidade e segurança da informação
-
----
-
-## Contato
-
-- **LinkedIn:** [Matheus Paiva](https://www.linkedin.com/in/matheus-paiva-208044255/)
-- **E-mail:** [matheuspaivabrito@outlook.com](mailto:matheuspaivabrito@outlook.com)
+[Todos os projetos](projetos/index.md) · [Stack técnica](stack.md) · [Contato](contato.md)

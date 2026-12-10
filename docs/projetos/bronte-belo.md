@@ -40,24 +40,6 @@ A área administrativa foi criada para dar autonomia à equipe do restaurante na
 
 Por meio do painel interno, a staff consegue acompanhar informações operacionais, gerenciar cardápios, revisar currículos, controlar eventos e ajustar elementos visuais da interface sem depender de alterações manuais no código.
 
-> As imagens abaixo preservam a aparência real da interface. Apenas nomes de pessoas foram borrados nos prints que exibem candidatos reais.
-
-### Acesso restrito da administração
-
-![Tela de login da área administrativa do Bronte Belo](../assets/images/bronte/bronte-admin-login.png)
-
-### Gerenciamento de cardápio
-
-![Tela de gerenciamento de cardápio do Bronte Belo](../assets/images/bronte/bronte-admin-menus.png)
-
-### Gestão de currículos
-
-![Tela de gestão de currículos do Bronte Belo com nomes de candidatos borrados](../assets/images/bronte/bronte-admin-careers-names-blurred.png)
-
-### Painel administrativo
-
-![Dashboard administrativo do Bronte Belo com nomes de candidatos borrados](../assets/images/bronte/bronte-admin-dashboard-names-blurred.png)
-
 ---
 
 ## Impacto do projeto
@@ -102,4 +84,4 @@ Além da presença pública, a existência de uma área administrativa reforça 
 
 ## Link do projeto
 
-🌐 [Acessar o site oficial do Bronte Belo](https://brontebelorestaurants.com.au)
+🌐 [Acessar o site oficial do Bronte Belo](https://www.brontebelorestaurants.com.au/)

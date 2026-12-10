@@ -6,7 +6,7 @@ O **SIB — Summit Internacional de Branding** é um evento internacional voltad
 
 O projeto consistiu na reconstrução completa do site oficial, substituindo uma instalação anterior por uma aplicação moderna, responsiva e preparada para as edições do SIB em diferentes países. O site está publicado em produção e atende participantes, palestrantes, organizadores e pessoas interessadas nas próximas edições.
 
-🌐 [Acessar o site oficial do SIB](https://siboficial.com/japan/)
+🌐 [Acessar o site oficial do SIB](https://siboficial.com/sao_paulo/)
 
 ---
 
@@ -213,4 +213,4 @@ O projeto demonstra uma entrega completa: concepção visual, desenvolvimento fr
 
 ## Link do projeto
 
-🌐 [siboficial.com](https://siboficial.com/japan/)
+🌐 [siboficial.com](https://siboficial.com/sao_paulo/)

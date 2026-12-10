@@ -1,72 +1,25 @@
 # Stack Técnica
 
-Esta página reúne as principais tecnologias, práticas e áreas técnicas presentes nos projetos do portfólio.
-
----
-
 ## Backend
 
-- Python
-- FastAPI
-- APIs REST
-- SQLAlchemy
-- Alembic
-- MySQL
-- Autenticação com JWT
-- Controle de acesso
-- Separação de responsabilidades
-- Organização por domínio
+Python e FastAPI para APIs HTTP, com Pydantic e OpenAPI para validação e contratos. Autorização contextual e tratamento de erros ajudam a tornar o comportamento da API verificável. [NexoDesk](projetos/nexodesk.md)
 
----
+## Dados e mensageria
 
-## Automação e dados
+PostgreSQL, SQLAlchemy e Alembic para modelagem relacional, transações e evolução de esquemas. Redis para estado temporário, Kafka e outbox como recursos de processamento assíncrono. [AtlasCore](projetos/atlascore.md)
 
-- Coleta de dados
-- Tratamento de informações
-- Normalização
-- Scripts automatizados
-- Integração com fontes externas
-- Preparação de dados para consulta
+## Arquitetura
 
----
+Fronteiras de domínio, fatias verticais, componentes reutilizáveis e adaptadores. Separação de comandos e consultas quando leitura e escrita pedem modelos diferentes. [AtlasCore](projetos/atlascore.md)
 
-## Front-end e demonstrações
+## Frontend
 
-- Interfaces web
-- Dados mockados
-- Páginas demonstrativas
-- Organização visual
-- Fluxos navegáveis
-- Publicação de demos estáticas
+Angular e TypeScript para interfaces tipadas, tratamento de estados assíncronos e visualização de documentos. Prerenderização e SEO técnico em sites de conteúdo. [Rúbrica](projetos/rubrica.md) · [SIB](projetos/sib.md)
 
----
+## Qualidade
 
-## Infraestrutura e publicação
+Pytest, Vitest e Playwright para verificar regras, contratos, integrações e jornadas de navegador conforme o risco. Análise estática, CI e documentação técnica apoiam a evolução. [Rúbrica](projetos/rubrica.md)
 
-- Git
-- GitHub
-- GitHub Pages
-- Cloudflare Pages
-- Docker
-- Ambientes separados para demonstração e produção
+## Observabilidade e infraestrutura
 
----
-
-## Documentação
-
-- MkDocs
-- Markdown
-- Documentação técnica
-- Estudos de caso
-- Registro de decisões
-- Separação entre informação pública e confidencial
-
----
-
-## Segurança e confidencialidade
-
-- Não exposição de credenciais
-- Não exposição de dados reais
-- Controle do que é público
-- Separação entre demonstração e ambiente real
-- Cuidado com regras de negócio sensíveis
+Linux e Docker Compose para ambientes reproduzíveis. OpenTelemetry, Alloy, Prometheus, Loki, Tempo e Grafana para trabalhar com métricas, logs e rastros. Python e Make para rotinas de validação e manutenção. [Platform Infra](projetos/platform-infra.md)

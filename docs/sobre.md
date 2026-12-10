@@ -1,41 +1,11 @@
 # Sobre
 
-Meu nome é **Matheus Paiva**.
-
-Sou desenvolvedor com foco em construção de sistemas, backend, automações, APIs, documentação técnica e arquitetura de aplicações.
-
-Tenho interesse em criar soluções que saem do código e chegam em produto: sistemas organizados, utilizáveis, documentados e preparados para evolução.
-
----
+Sou **Matheus Paiva**, desenvolvedor de software com foco em backend, arquitetura e infraestrutura. Meu interesse está em sistemas cujas responsabilidades sejam claras, que possam evoluir com mudanças verificáveis e cujo comportamento possa ser investigado.
 
 ## Como trabalho
 
-Procuro construir projetos com foco em:
+No backend, começo pelo comportamento que precisa ser preservado. Isso orienta o desenho das interfaces, a modelagem dos dados e os limites das transações. Em integrações, considero como o sistema deve responder quando uma dependência falha ou um evento chega novamente.
 
-- organização;
-- clareza;
-- segurança;
-- manutenção;
-- documentação;
-- separação de responsabilidades;
-- visão de produto;
-- entrega prática.
+Trato testes, automação e documentação como partes da entrega. Um teste deve deixar claro qual risco verifica. Um ambiente reproduzível ajuda a investigar uma falha, e uma nota de decisão ajuda a entender por que uma abordagem era adequada ao problema.
 
----
-
-## Áreas de interesse
-
-- Backend
-- APIs
-- Automação
-- Sistemas empresariais
-- Integrações
-- Produtos SaaS
-- Documentação técnica
-- Arquitetura de software
-
----
-
-## Portfólio
-
-Este portfólio foi criado para apresentar projetos selecionados sem comprometer informações confidenciais, dados reais ou estratégias internas de produtos.
+Os [estudos de caso](projetos/index.md) mostram essas questões em contextos diferentes. Para conversar sobre um projeto, use os [canais de contato](contato.md).

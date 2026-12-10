@@ -20,7 +20,34 @@ theme:
     accent: cyan
 
 plugins:
-  - search
+  - search:
+      lang:
+        - pt
+        - en
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: false
+      reconfigure_search: false
+      languages:
+        - locale: pt-BR
+          name: Português (Brasil)
+          default: true
+          build: true
+        - locale: en
+          name: English
+          build: true
+          site_name: Technical Portfolio - Matheus Paiva
+          site_description: Technical projects and case studies by Matheus Paiva
+          nav_translations:
+            Início: Home
+            Projetos: Projects
+            Visão geral: Overview
+            Sistema para Vinícola: Winery Monitoring System
+            Pesquisa: Research
+            IA Generativa no Desenvolvimento de Software: Generative AI in Software Development
+            Stack Técnica: Technical Stack
+            Sobre: About
+            Contato: Contact
 
 markdown_extensions:
   - admonition
@@ -51,6 +78,10 @@ nav:
       - BOT FIPE: projetos/bot-fipe.md
       - Sistema para Vinícola: projetos/vinicola.md
       - Atlas: projetos/atlas.md
+      - AtlasCore: projetos/atlascore.md
+      - NexoDesk: projetos/nexodesk.md
+      - Rúbrica: projetos/rubrica.md
+      - Platform Infra: projetos/platform-infra.md
 
   - Pesquisa:
       - IA Generativa no Desenvolvimento de Software: pesquisa/ia_generativa_no_desenvolvimento_de_software.md
