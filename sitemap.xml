@@ -1,47 +1,213 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <url>
-         <loc>https://matheuspaivabrito.github.io/</loc>
-         <lastmod>2026-09-07</lastmod>
+        <loc>https://matheuspaivabrito.github.io/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheuspaivabrito.github.io/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://matheuspaivabrito.github.io/en/"/>
     </url>
     <url>
-         <loc>https://matheuspaivabrito.github.io/contato/</loc>
-         <lastmod>2026-09-07</lastmod>
+        <loc>https://matheuspaivabrito.github.io/contato/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheuspaivabrito.github.io/contato/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://matheuspaivabrito.github.io/en/contato/"/>
     </url>
     <url>
-         <loc>https://matheuspaivabrito.github.io/sobre/</loc>
-         <lastmod>2026-09-07</lastmod>
+        <loc>https://matheuspaivabrito.github.io/sobre/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheuspaivabrito.github.io/sobre/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://matheuspaivabrito.github.io/en/sobre/"/>
     </url>
     <url>
-         <loc>https://matheuspaivabrito.github.io/stack/</loc>
-         <lastmod>2026-09-07</lastmod>
+        <loc>https://matheuspaivabrito.github.io/stack/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheuspaivabrito.github.io/stack/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://matheuspaivabrito.github.io/en/stack/"/>
     </url>
     <url>
-         <loc>https://matheuspaivabrito.github.io/pesquisa/ia_generativa_no_desenvolvimento_de_software/</loc>
-         <lastmod>2026-09-07</lastmod>
+        <loc>https://matheuspaivabrito.github.io/pesquisa/ia_generativa_no_desenvolvimento_de_software/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheuspaivabrito.github.io/pesquisa/ia_generativa_no_desenvolvimento_de_software/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://matheuspaivabrito.github.io/en/pesquisa/ia_generativa_no_desenvolvimento_de_software/"/>
     </url>
     <url>
-         <loc>https://matheuspaivabrito.github.io/projetos/</loc>
-         <lastmod>2026-09-07</lastmod>
+        <loc>https://matheuspaivabrito.github.io/projetos/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheuspaivabrito.github.io/projetos/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://matheuspaivabrito.github.io/en/projetos/"/>
     </url>
     <url>
-         <loc>https://matheuspaivabrito.github.io/projetos/atlas/</loc>
-         <lastmod>2026-09-07</lastmod>
+        <loc>https://matheuspaivabrito.github.io/projetos/atlas/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheuspaivabrito.github.io/projetos/atlas/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://matheuspaivabrito.github.io/en/projetos/atlas/"/>
     </url>
     <url>
-         <loc>https://matheuspaivabrito.github.io/projetos/bot-fipe/</loc>
-         <lastmod>2026-09-07</lastmod>
+        <loc>https://matheuspaivabrito.github.io/projetos/atlascore/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheuspaivabrito.github.io/projetos/atlascore/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://matheuspaivabrito.github.io/en/projetos/atlascore/"/>
     </url>
     <url>
-         <loc>https://matheuspaivabrito.github.io/projetos/bronte-belo/</loc>
-         <lastmod>2026-09-07</lastmod>
+        <loc>https://matheuspaivabrito.github.io/projetos/bot-fipe/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheuspaivabrito.github.io/projetos/bot-fipe/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://matheuspaivabrito.github.io/en/projetos/bot-fipe/"/>
     </url>
     <url>
-         <loc>https://matheuspaivabrito.github.io/projetos/sib/</loc>
-         <lastmod>2026-09-07</lastmod>
+        <loc>https://matheuspaivabrito.github.io/projetos/bronte-belo/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheuspaivabrito.github.io/projetos/bronte-belo/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://matheuspaivabrito.github.io/en/projetos/bronte-belo/"/>
     </url>
     <url>
-         <loc>https://matheuspaivabrito.github.io/projetos/vinicola/</loc>
-         <lastmod>2026-09-07</lastmod>
+        <loc>https://matheuspaivabrito.github.io/projetos/nexodesk/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheuspaivabrito.github.io/projetos/nexodesk/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://matheuspaivabrito.github.io/en/projetos/nexodesk/"/>
+    </url>
+    <url>
+        <loc>https://matheuspaivabrito.github.io/projetos/platform-infra/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheuspaivabrito.github.io/projetos/platform-infra/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://matheuspaivabrito.github.io/en/projetos/platform-infra/"/>
+    </url>
+    <url>
+        <loc>https://matheuspaivabrito.github.io/projetos/rubrica/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheuspaivabrito.github.io/projetos/rubrica/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://matheuspaivabrito.github.io/en/projetos/rubrica/"/>
+    </url>
+    <url>
+        <loc>https://matheuspaivabrito.github.io/projetos/sib/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheuspaivabrito.github.io/projetos/sib/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://matheuspaivabrito.github.io/en/projetos/sib/"/>
+    </url>
+    <url>
+        <loc>https://matheuspaivabrito.github.io/projetos/vinicola/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheuspaivabrito.github.io/projetos/vinicola/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://matheuspaivabrito.github.io/en/projetos/vinicola/"/>
+    </url>
+    <url>
+        <loc>https://matheuspaivabrito.github.io/en/contato/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://matheuspaivabrito.github.io/en/contato/"/>
+        <xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheuspaivabrito.github.io/contato/"/>
+    </url>
+    <url>
+        <loc>https://matheuspaivabrito.github.io/en/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://matheuspaivabrito.github.io/en/"/>
+        <xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheuspaivabrito.github.io/"/>
+    </url>
+    <url>
+        <loc>https://matheuspaivabrito.github.io/en/sobre/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://matheuspaivabrito.github.io/en/sobre/"/>
+        <xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheuspaivabrito.github.io/sobre/"/>
+    </url>
+    <url>
+        <loc>https://matheuspaivabrito.github.io/en/stack/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://matheuspaivabrito.github.io/en/stack/"/>
+        <xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheuspaivabrito.github.io/stack/"/>
+    </url>
+    <url>
+        <loc>https://matheuspaivabrito.github.io/en/pesquisa/ia_generativa_no_desenvolvimento_de_software/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://matheuspaivabrito.github.io/en/pesquisa/ia_generativa_no_desenvolvimento_de_software/"/>
+        <xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheuspaivabrito.github.io/pesquisa/ia_generativa_no_desenvolvimento_de_software/"/>
+    </url>
+    <url>
+        <loc>https://matheuspaivabrito.github.io/en/projetos/atlas/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://matheuspaivabrito.github.io/en/projetos/atlas/"/>
+        <xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheuspaivabrito.github.io/projetos/atlas/"/>
+    </url>
+    <url>
+        <loc>https://matheuspaivabrito.github.io/en/projetos/atlascore/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://matheuspaivabrito.github.io/en/projetos/atlascore/"/>
+        <xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheuspaivabrito.github.io/projetos/atlascore/"/>
+    </url>
+    <url>
+        <loc>https://matheuspaivabrito.github.io/en/projetos/bot-fipe/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://matheuspaivabrito.github.io/en/projetos/bot-fipe/"/>
+        <xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheuspaivabrito.github.io/projetos/bot-fipe/"/>
+    </url>
+    <url>
+        <loc>https://matheuspaivabrito.github.io/en/projetos/bronte-belo/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://matheuspaivabrito.github.io/en/projetos/bronte-belo/"/>
+        <xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheuspaivabrito.github.io/projetos/bronte-belo/"/>
+    </url>
+    <url>
+        <loc>https://matheuspaivabrito.github.io/en/projetos/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://matheuspaivabrito.github.io/en/projetos/"/>
+        <xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheuspaivabrito.github.io/projetos/"/>
+    </url>
+    <url>
+        <loc>https://matheuspaivabrito.github.io/en/projetos/nexodesk/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://matheuspaivabrito.github.io/en/projetos/nexodesk/"/>
+        <xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheuspaivabrito.github.io/projetos/nexodesk/"/>
+    </url>
+    <url>
+        <loc>https://matheuspaivabrito.github.io/en/projetos/platform-infra/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://matheuspaivabrito.github.io/en/projetos/platform-infra/"/>
+        <xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheuspaivabrito.github.io/projetos/platform-infra/"/>
+    </url>
+    <url>
+        <loc>https://matheuspaivabrito.github.io/en/projetos/rubrica/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://matheuspaivabrito.github.io/en/projetos/rubrica/"/>
+        <xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheuspaivabrito.github.io/projetos/rubrica/"/>
+    </url>
+    <url>
+        <loc>https://matheuspaivabrito.github.io/en/projetos/sib/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://matheuspaivabrito.github.io/en/projetos/sib/"/>
+        <xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheuspaivabrito.github.io/projetos/sib/"/>
+    </url>
+    <url>
+        <loc>https://matheuspaivabrito.github.io/en/projetos/vinicola/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://matheuspaivabrito.github.io/en/projetos/vinicola/"/>
+        <xhtml:link rel="alternate" hreflang="pt-BR" href="https://matheuspaivabrito.github.io/projetos/vinicola/"/>
     </url>
 </urlset>
