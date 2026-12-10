@@ -6,11 +6,10 @@ Estudos de engenharia de software, de fundações backend e sistemas com estado 
 
 | Projeto | Foco do estudo |
 | --- | --- |
-| [AtlasCore](atlascore.md) | Scaffolding, modularidade e evolução de contratos em uma fundação backend. |
+| [AtlasCore](atlas.md) | Scaffolding, modularidade e evolução de contratos em uma fundação backend. |
 | [NexoDesk](nexodesk.md) | Consistência sob concorrência, autorização contextual e tempo real em atendimento B2B. |
 | [Rúbrica](rubrica.md) | Integridade documental, versionamento e testes em camadas para gestão e assinatura de PDFs. |
 | [Platform Infra](platform-infra.md) | Coleta, armazenamento e visualização de telemetria para serviços conteinerizados. |
-| [Atlas](atlas.md) | Visão geral de uma base para backends, automações e produtos digitais. |
 
 ## Web, automação e IoT
 

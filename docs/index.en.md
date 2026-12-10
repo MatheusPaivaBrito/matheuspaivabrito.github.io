@@ -6,7 +6,7 @@ I’m a software developer focused on **backend engineering, architecture, and i
 
 <div class="grid cards" markdown>
 
--   **AtlasCore** — How can a reusable foundation leave room for each application to evolve? [Explore the case study](projetos/atlascore.md)
+-   **AtlasCore** — How can a reusable foundation leave room for each application to evolve? [Explore the case study](projetos/atlas.md)
 -   **NexoDesk** — How can concurrent changes stay consistent while the interface receives real-time updates? [Explore the case study](projetos/nexodesk.md)
 -   **Rúbrica** — How can a system preserve the link between a PDF version, an operation, and its history? [Explore the case study](projetos/rubrica.md)
 -   **Platform Infra** — How can metrics, logs, and traces help investigate containerized services? [Explore the case study](projetos/platform-infra.md)

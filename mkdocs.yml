@@ -5,6 +5,7 @@ site_url: https://matheuspaivabrito.github.io
 
 theme:
   name: material
+  custom_dir: overrides
   language: pt-BR
   features:
     - navigation.tabs
@@ -68,6 +69,10 @@ extra:
       link: mailto:matheuspaivabrito@outlook.com
       name: E-mail
 
+not_in_nav: |
+  /projetos/atlascore.md
+  /projetos/atlascore.en.md
+
 nav:
   - Início: index.md
 
@@ -77,8 +82,7 @@ nav:
       - Bronte Belo: projetos/bronte-belo.md
       - BOT FIPE: projetos/bot-fipe.md
       - Sistema para Vinícola: projetos/vinicola.md
-      - Atlas: projetos/atlas.md
-      - AtlasCore: projetos/atlascore.md
+      - AtlasCore: projetos/atlas.md
       - NexoDesk: projetos/nexodesk.md
       - Rúbrica: projetos/rubrica.md
       - Platform Infra: projetos/platform-infra.md

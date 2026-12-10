@@ -1,40 +1,26 @@
-# Atlas
+# AtlasCore
 
-## Overview
+## Engineering problem
 
-**Atlas** is a private foundation for building backends, automations, and digital products.
+AtlasCore, also known as Atlas, is a private Python backend foundation for building modular applications, automations, and digital products. It provides scaffolding, shared components, and conventions for interfaces, persistence, and testing. The challenge is to reuse the groundwork while allowing each application to evolve with its own rules.
 
-It aims to make new projects easier to start with consistent API conventions, clear responsibilities, identity, service contracts, and documentation.
+## Capabilities and stack
 
-!!! note "Private project"
-    This overview describes the project at a high level.
+- **Project generation.** Scaffolding creates an initial structure supported by documentation and automated checks. Shared primitives cover cross-cutting needs in HTTP, validation, persistence, and observability.
+- **APIs and contracts.** FastAPI and Pydantic support typed HTTP contracts and OpenAPI documentation. Versioned schemas make integration expectations explicit.
+- **Data and identity.** PostgreSQL and SQLAlchemy support relational modeling. Alembic versions schema changes. The foundation includes identity and authorization capabilities, with Redis for temporary state.
+- **Messaging.** The foundation demonstrates asynchronous processing with an outbox and Kafka. Conceptually, an outbox records the intent to publish alongside a state change and treats publication as a separate responsibility.
 
-## Objective
+## Architecture and trade-offs
 
-Build a reusable foundation for turning ideas into working systems and reducing repeated setup work across B2B and consumer applications.
+The project uses **DDD** selectively to name domain concepts and define boundaries. **Vertical Slices** group interfaces, validation, and behavior around a capability. **Clean Architecture** principles guide boundaries where persistence or integration dependencies need to be replaceable. **Commands and queries** are separated at the application level where reads and writes may benefit from different models.
 
-## What Atlas demonstrates
+Reuse comes with coordination costs. Changes to shared code affect its consumers, while a generated application can evolve independently and adopt foundation improvements at its own pace. In messaging, separating confirmation of a change from event delivery supports asynchronous processing and makes tracking failures and redelivery necessary.
 
-- Backend architecture with clear responsibilities and reusable APIs.
-- Project organization for maintenance and growth.
-- Identity, authorization, and permission management.
-- Service communication through explicit contracts.
-- Planned use of databases, caching, messaging, and observability.
-- Generation of new projects from a common foundation.
-- Preparation for future AI integrations.
+## Quality and operations
 
-## Selected stack
+Pytest covers components, contracts, and controlled integrations. Ruff and automated CI checks help catch regressions. Docker Compose supports reproducible local environments, and the Kubernetes artifacts provide declarative reference configuration. Bilingual MkDocs documentation, decision records, and diagnostic capabilities support the foundation.
 
-Python, FastAPI, PostgreSQL, Redis, Kafka, Docker, Kubernetes, MkDocs, and GitHub Actions.
+## Skills demonstrated
 
-## Public scope
-
-This overview focuses on the product concept and the technical capabilities required for a reusable foundation.
-
-## Planned development
-
-Areas of future work include project generation, infrastructure selection per service, closer messaging integration, and observability. The roadmap also describes an API for AI capabilities and data pipelines for dataset preparation.
-
-## Summary
-
-Atlas applies reusable conventions to the initial structure and subsequent evolution of software projects.
+Reusable foundation design, modular decomposition, contract and schema evolution, asynchronous integration, and architecture documentation.

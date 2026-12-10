@@ -6,11 +6,10 @@ Software engineering case studies spanning backend foundations and stateful syst
 
 | Project | Case study focus |
 | --- | --- |
-| [AtlasCore](atlascore.md) | Scaffolding, modularity, and contract evolution in a backend foundation. |
+| [AtlasCore](atlas.md) | Scaffolding, modularity, and contract evolution in a backend foundation. |
 | [NexoDesk](nexodesk.md) | Consistency under concurrency, contextual authorization, and real-time updates for B2B support. |
 | [Rúbrica](rubrica.md) | Document integrity, versioning, and layered testing for PDF management and signing. |
 | [Platform Infra](platform-infra.md) | Collection, storage, and visualization of telemetry for containerized services. |
-| [Atlas](atlas.md) | Overview of a foundation for backends, automation, and digital products. |
 
 ## Web, automation, and IoT
 

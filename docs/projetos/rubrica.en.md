@@ -1,5 +1,11 @@
 # Rúbrica
 
+## Purpose
+
+Rúbrica brings PDF document management and electronic signing into one platform. It gives teams one place to organize versions, request signatures, and consult the history associated with a document.
+
+[Visit the Rúbrica website](https://rubricasignature.com/)
+
 ## Engineering problem
 
 Rúbrica is a web platform for document management and electronic signing of PDFs. The challenge is to preserve the link between a file version, the outcome of an operation, and its history, including when concurrent changes or external dependencies are involved.

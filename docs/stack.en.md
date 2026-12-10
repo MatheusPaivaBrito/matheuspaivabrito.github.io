@@ -6,11 +6,11 @@ Python and FastAPI for HTTP APIs, with Pydantic and OpenAPI for validation and c
 
 ## Data and messaging
 
-PostgreSQL, SQLAlchemy, and Alembic for relational modeling, transactions, and schema evolution. Redis for temporary state, Kafka and the outbox pattern for asynchronous processing. [AtlasCore](projetos/atlascore.md)
+PostgreSQL, SQLAlchemy, and Alembic for relational modeling, transactions, and schema evolution. Redis for temporary state, Kafka and the outbox pattern for asynchronous processing. [AtlasCore](projetos/atlas.md)
 
 ## Architecture
 
-Domain boundaries, vertical slices, reusable components, and adapters. Command and query separation where reads and writes benefit from different models. [AtlasCore](projetos/atlascore.md)
+Domain boundaries, vertical slices, reusable components, and adapters. Command and query separation where reads and writes benefit from different models. [AtlasCore](projetos/atlas.md)
 
 ## Frontend
 

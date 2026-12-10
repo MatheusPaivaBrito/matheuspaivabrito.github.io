@@ -1,92 +1,26 @@
-# Atlas
+# AtlasCore
 
-## Visão geral
+## Problema de engenharia
 
-O **Atlas** é uma base privada para criação de backends, automações e produtos digitais.
+AtlasCore, também chamado de Atlas, é uma fundação backend privada em Python para criar aplicações modulares, automações e produtos digitais. O ponto de partida reúne scaffolding, componentes compartilhados e convenções para interfaces, persistência e testes. O desafio é reaproveitar o trabalho de base e permitir que cada aplicação evolua com suas próprias regras.
 
-A proposta do projeto é acelerar a construção de novas soluções mantendo um padrão técnico consistente: APIs bem organizadas, separação de responsabilidades, autenticação, contratos entre serviços, documentação e preparação para evolução.
+## Capacidades e stack
 
-Por ser uma iniciativa estratégica, o código-fonte e os detalhes internos não são públicos.
+- **Geração de projetos.** O scaffolding cria a estrutura inicial, com suporte de documentação e verificações automatizadas. Primitivas compartilhadas atendem necessidades transversais de HTTP, validação, persistência e observabilidade.
+- **APIs e contratos.** FastAPI e Pydantic dão suporte a contratos HTTP tipados e à documentação OpenAPI. Esquemas versionados explicitam expectativas em integrações.
+- **Dados e identidade.** PostgreSQL e SQLAlchemy sustentam a modelagem relacional. Alembic versiona mudanças de esquema. A base contempla identidade e autorização, além de Redis para estado temporário.
+- **Mensageria.** A base demonstra processamento assíncrono com outbox e Kafka. Conceitualmente, a outbox permite registrar a intenção de publicar junto à mudança de estado e tratar a publicação como uma responsabilidade separada.
 
-!!! warning "Projeto privado"
-    Esta página apresenta o Atlas apenas em alto nível. Regras internas, código-fonte, estrutura completa, credenciais, decisões proprietárias e detalhes sensíveis de arquitetura não são expostos.
+## Arquitetura e trade-offs
 
----
+O projeto aplica **DDD** seletivamente para dar nomes aos conceitos e delimitar responsabilidades de domínio. **Vertical Slices** aproximam interface, validação e comportamento em torno de uma capacidade. Princípios de **Clean Architecture** orientam fronteiras em que dependências de persistência ou integração precisam ser substituíveis. A separação entre **comandos e consultas** aparece no nível da aplicação, onde escrever e ler podem exigir modelos distintos.
 
-## Objetivo
+O reaproveitamento traz um custo de coordenação. Uma mudança em código compartilhado afeta seus consumidores, enquanto uma aplicação gerada pode evoluir de forma independente e incorporar melhorias da base em seu próprio ritmo. Na mensageria, separar a confirmação de uma mudança da entrega do evento facilita o tratamento assíncrono e exige acompanhar falhas e reentregas.
 
-Criar uma fundação reutilizável para transformar ideias em sistemas reais com menos retrabalho.
+## Qualidade e operação
 
-O Atlas não é apenas um projeto único. Ele funciona como uma base técnica para gerar e evoluir outros projetos, tanto em cenários **B2B** quanto em produtos voltados ao consumidor final.
+Pytest cobre componentes, contratos e integrações controladas. Ruff e verificações automatizadas em CI ajudam a identificar regressões. Docker Compose apoia ambientes locais reproduzíveis, e os artefatos de Kubernetes servem como configuração declarativa de referência. A documentação bilíngue em MkDocs, os registros de decisão e os recursos de diagnóstico complementam a base.
 
----
+## Competências demonstradas
 
-## O que o Atlas demonstra
-
-- Arquitetura backend com separação clara entre responsabilidades.
-- Criação de APIs independentes e reutilizáveis.
-- Organização de projeto voltada para manutenção e crescimento.
-- Autenticação, autorização e controle de permissões.
-- Comunicação entre serviços por contratos explícitos.
-- Uso planejado de banco de dados, cache, mensageria e observabilidade.
-- Capacidade de gerar novos projetos a partir de uma base comum.
-- Preparação para futuras integrações com inteligência artificial.
-
----
-
-## Stack em alto nível
-
-- Python
-- FastAPI
-- PostgreSQL
-- Redis
-- Kafka
-- Docker
-- Kubernetes
-- MkDocs
-- GitHub Actions
-
----
-
-## Como o projeto é apresentado publicamente
-
-O Atlas é apresentado como uma visão de produto e capacidade técnica.
-
-O foco público é mostrar:
-
-- maturidade de arquitetura;
-- domínio de backend;
-- preocupação com segurança;
-- visão de produto;
-- organização para projetos escaláveis;
-- capacidade de criar soluções reutilizáveis.
-
-Não são apresentados:
-
-- repositório privado;
-- código-fonte;
-- diagramas internos completos;
-- fluxos estratégicos;
-- dados reais;
-- segredos técnicos ou comerciais.
-
----
-
-## Próximos passos
-
-O Atlas segue em evolução como uma base privada para novos produtos.
-
-As frentes futuras incluem:
-
-- melhoria do gerador de projetos;
-- seleção de infraestrutura por serviço;
-- integração mais forte com mensageria;
-- evolução da camada de observabilidade;
-- criação de uma API dedicada para recursos de inteligência artificial;
-- suporte a fluxos de dados para construção de datasets.
-
----
-
-## Resumo
-
-O Atlas representa uma forma de trabalhar: transformar experiência técnica em uma base reutilizável, segura e organizada para acelerar novos projetos sem começar do zero a cada entrega.
+Projeto de fundações reutilizáveis, decomposição modular, evolução de contratos e esquemas, integração assíncrona e documentação arquitetural.

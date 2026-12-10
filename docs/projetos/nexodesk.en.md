@@ -1,5 +1,11 @@
 # NexoDesk
 
+## Purpose
+
+NexoDesk brings customer support into a shared workspace for business teams. It helps teams follow customer requests and see the current state of work in progress.
+
+[Visit the NexoDesk website](https://nexomktdigital.com.br/)
+
 ## Engineering problem
 
 NexoDesk is a B2B customer support system. The backend must keep concurrent changes consistent and keep the interface informed as state evolves. Each operation must also respect the requester's access context.

@@ -1,5 +1,11 @@
 # NexoDesk
 
+## Propósito
+
+O NexoDesk reúne o atendimento ao cliente em um espaço de trabalho para equipes de empresas. A proposta é facilitar o acompanhamento das solicitações e dar à equipe uma visão atualizada do trabalho em andamento.
+
+[Visitar o site do NexoDesk](https://nexomktdigital.com.br/)
+
 ## Problema de engenharia
 
 NexoDesk é um sistema B2B de atendimento ao cliente. O backend precisa preservar a coerência de mudanças feitas em paralelo e manter a interface informada conforme o estado evolui. Cada operação também precisa respeitar o contexto de acesso de quem a solicita.

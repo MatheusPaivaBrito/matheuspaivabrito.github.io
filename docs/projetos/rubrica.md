@@ -1,5 +1,11 @@
 # Rúbrica
 
+## Propósito
+
+A Rúbrica reúne gestão documental e assinatura eletrônica de PDFs. A proposta é permitir que as equipes organizem versões, solicitem assinaturas e consultem o histórico associado ao documento em um único lugar.
+
+[Visitar o site da Rúbrica](https://rubricasignature.com/)
+
 ## Problema de engenharia
 
 Rúbrica é uma plataforma web de gestão documental e assinatura eletrônica de PDFs. O desafio é preservar a relação entre a versão de um arquivo, o resultado de uma operação e seu histórico, mesmo quando há mudanças concorrentes ou dependências externas envolvidas.

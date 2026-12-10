@@ -6,7 +6,7 @@ Sou desenvolvedor de software com foco em **backend, arquitetura e infraestrutur
 
 <div class="grid cards" markdown>
 
--   **AtlasCore** — Como criar uma base reutilizável e deixar espaço para a evolução de cada aplicação? [Explorar o estudo](projetos/atlascore.md)
+-   **AtlasCore** — Como criar uma base reutilizável e deixar espaço para a evolução de cada aplicação? [Explorar o estudo](projetos/atlas.md)
 -   **NexoDesk** — Como manter mudanças concorrentes coerentes e informar a interface em tempo real? [Explorar o estudo](projetos/nexodesk.md)
 -   **Rúbrica** — Como preservar o vínculo entre a versão de um PDF, uma operação e seu histórico? [Explorar o estudo](projetos/rubrica.md)
 -   **Platform Infra** — Como usar métricas, logs e rastros para investigar serviços conteinerizados? [Explorar o estudo](projetos/platform-infra.md)
